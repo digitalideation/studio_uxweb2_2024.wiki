@@ -4,7 +4,7 @@
     </li>
     <li ><a href="https://github.com/digitalideation/studio_uxweb2_2024/wiki/Interactions-with-cross-device-applications">Interactions with cross device applications</a></li>
     <li ><a href="https://github.com/digitalideation/studio_uxweb2_2024/wiki/Protocols">Protocols</a></li>
-    <li ><a href="https://github.com/digitalideation/studio_uxweb2_2024/wiki/Node.js-and-socket.io">Node.js and Socket.io</a></li>
+    <li ><a href="https://github.com/digitalideation/studio_uxweb2_2024/wiki/Node-js-and-socket.io">Node.js and Socket.io</a></li>
     <li ><a href="https://github.com/digitalideation/studio_uxweb2_2024/wiki/css-animations-and-svg">CSS Animations and SVG</a></li>
     <li ><a href="https://github.com/digitalideation/studio_uxweb2_2024/wiki/Playful-CSS">Playful CSS</a></li>
      <li ><a href="https://github.com/digitalideation/studio_uxweb2_2024/wiki/CSS-Animationen-per-Javascript-steuern">Javascript Events und CSS</a></li>
