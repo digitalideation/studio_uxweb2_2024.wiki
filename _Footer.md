@@ -1,0 +1,1 @@
+Studio UX 2 and Web & Mobile Design and Engineering 2 – 2024 ©Digital Ideation, HSLU, Angie Born and Maria Husmann. With material generously provided by Hanna Züllig.
