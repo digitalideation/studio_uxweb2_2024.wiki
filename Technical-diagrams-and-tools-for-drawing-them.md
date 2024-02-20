@@ -22,5 +22,5 @@ Diagrams are an important part of a technical documentation. They help someone n
 ## Examples
 As reference, here are a system architecture and a sequence diagram for a past project in Studio Web & Mobile 1.
 
-![System architecture diagram](/images/architecture.png)
-![Sequence diagram](/images/sequence.png)
+![System architecture diagram](images/architecture.png)
+![Sequence diagram](images/sequence.png)
