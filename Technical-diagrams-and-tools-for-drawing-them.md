@@ -1,8 +1,8 @@
 ## Your task
 * Draw a system architecture diagram for your project
-* Draw a sequence diagram for your project
+* Draw a sequence diagram for your project. You can focus on a specific, interesting part, e.g. the websocket communication.
 
-You are free to use any tool you want. Below you can find some suggestions. The diagrams can change as your project evolves.
+You are free to use any tool you want. Below you can find some suggestions. The diagrams can change as your project evolves. My recommendation is to include the diagrams in a markdown file in your project. A good example for a clean project documentation is [André Lergier's project](https://github.com/andre-lergier/hslu-studio-web-2).
 
 ## Diagrams 
 Diagrams are an important part of a technical documentation. They help someone new to the project (or your future self) to get a quick understanding of your system. They can also help you when you plan your system before you start implementing. Diagrams can be drawn a different levels of abstraction and focus on different parts of your system. In this course, you are required to hand-in a sequence diagram describing the communication and a system architecture diagram that shows the most important components in your system and how they related to each other.
@@ -16,10 +16,11 @@ Diagrams are an important part of a technical documentation. They help someone n
 * [PlantUML Tutorial](https://blog.anoff.io/2018-07-31-diagrams-with-plantuml/)
 * [draw.io](https://www.draw.io/)
 * [Online tool for sequence diagrams](https://sequencediagram.org/)
-* [Mermaid](https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/)
+* [Mermaid](https://github.com/mermaid-js/mermaid#readme)
+* [Mermaid in Github](https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/)
 
 ## Examples
-As reference, here are a system architecture and a sequence diagram for the project in Studio Web & Mobile 1.
+As reference, here are a system architecture and a sequence diagram for a past project in Studio Web & Mobile 1.
 
-![System architecture diagram](../wiki/images/architecture.png)
-![Sequence diagram](../wiki/images/sequence.png)
+![System architecture diagram](/images/architecture.png)
+![Sequence diagram](/images/sequence.png)
