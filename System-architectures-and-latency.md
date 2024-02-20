@@ -3,7 +3,7 @@
 * Read about the latency
 
 ## Architectural terms exercise
-Here's a list of terms that are used to describe the architecture of systems. Feel free to suggest terms that are missing from the list. Pick at least three terms each. Take some time to research what each term stands for. Then explain it to your colleague by drawing the most important components onto this [Miro board](https://miro.com/app/board/o9J_lXwd7Gw=/).
+Here's a list of terms that are used to describe the architecture of systems. Feel free to suggest terms that are missing from the list. Pick at least three terms each. Take some time to research what each term stands for. Then explain it to your colleague by drawing the most important components onto this [Miro board](https://miro.com/app/board/uXjVNqj6T8I=/?share_link_id=666707773704).
 
 * Client-server
 * P2P

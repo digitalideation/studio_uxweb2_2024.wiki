@@ -1,5 +1,8 @@
 # Setting up your app in the Google cloud with HTTPS
-These are instructions to setup your applications in the Google Cloud Compute platform.
+These are instructions to setup your applications in the Google Cloud Compute platform with Docker. You could also install all necessary software directly on the host machine, however, using containers is considered best practice nowadays.
+
+## Docker
+Docker is a platform designed to make it easier to create, deploy, and run applications by using containers. **Containers** are similar to a virtual machine, but more lightweight. They contain everything needed to run a piece of software, including the code, runtime, system tools, system libraries, and settings. Docker containers can run on any system that supports Docker, **independent of the underlying operating system**.  Containers provide a high level of **isolation** between applications running on the same physical or virtual machine. Each container has its own filesystem, processes, and network interface, ensuring that applications running in different containers don't interfere with each other. Docker **simplifies the deployment process** (once you have learned to use it) by encapsulating the application and its dependencies into a single container that can be easily distributed and deployed on any Docker-enabled system. Additionally, Docker makes it easy to scale applications horizontally by spinning up multiple instances of the same . Docker promotes **consistency across different environments**, such as development, testing, and production. Since containers encapsulate all dependencies, you can be confident that your application will behave the same way in every environment.
 
 ## Dockerize your app
 - [Install Docker](https://docs.docker.com/get-docker/) on your computer
@@ -32,7 +35,7 @@ CMD [ "node", "server.js" ]
 
 
 ## Setup Google Compute Engine
-- You will get instructions by email from me, how to get a Google Cloud account with 25$ credit.
+- You will get instructions by email from me, how to get a Google Cloud account with 50$ credit.
 - Log into your account and create a VM instance (Compute engine => VM Instances => Create Instance)
 - Note the monthly estimates that your instance will cost. Consider whether latency is important to your application and choose a region accordingly. I had problems running the setup on e2-micro (in the picture below) and later switched to e2-medium.
 ![VM configuration](images/cloud/vm.png)
@@ -107,3 +110,7 @@ Host 34.116.234.56
 If you have a Vue (or React etc) application, you will have an additional build step and the setup becomes slightly more complex. Jonas Wolter from the 2021 class has a nice public implementation that you can use as a reference. [Github repository](https://github.com/moonclimber1/soap-bubbles)
 
 He has also setup an [automatic deployment](https://github.com/moonclimber1/soap-bubbles/blob/master/.github/workflows/deploy.yml) of commits from Github to the VM.
+
+
+# Resources
+* [Docker](https://docs.docker.com/get-started/overview/)
