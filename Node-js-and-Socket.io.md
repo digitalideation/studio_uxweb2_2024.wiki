@@ -28,7 +28,7 @@ Node.js is a back-end JavaScript runtime environment. It runs JavaScript outside
 * Create a new repository on Github (or wherever you host your git repos)
 * Run the following commands to disconnect the template from the DI repo and push to your own repo
     ```
-    git remote set-url https://github.com/your_user_name/your_repo_name.git
+    git remote set-url origin https://github.com/your_user_name/your_repo_name.git
     git branch -M main
     git push -u origin main
     ```
