@@ -34,19 +34,19 @@ Node.js is a back-end JavaScript runtime environment. It runs JavaScript outside
     ```
 * There are multiple templates in the same repository, alternatively you can also copy paste one of the templates and create a repository out of it.
 
-![Screenshot of drawing example](/images/template.jpg)
+![Screenshot of drawing example](images/template.jpg)
 
 ## Collaborative drawing example
 This examples uses an HTML canvas.
 The code is in the sub-folder [canvas_example](https://github.com/digitalideation/studio_uxweb2_2024/tree/main/canvas_example)
 
-![Screenshot of drawing example](/images/drawing.jpg)
+![Screenshot of drawing example](images/drawing.jpg)
 
 ## Ripple example
 This example uses SVG and animations.
 The code is in the sub-folder [ripple_example](https://github.com/digitalideation/studio_uxweb2_2024/tree/main/canvas_example)
 
-![Screenshot of ripple example](/images/ripple.jpg)
+![Screenshot of ripple example](images/ripple.jpg)
 
 ## Chat example (official socket.io tutorial)
 Work through the [socket.io tutorial](https://socket.io/docs/v4/tutorial/introduction) at your own pace. Chapter 9 is about scaling and already advanced, you don't need it for this class. You can still do it if you're interested. Once you have finished the tutorial, chose some tasks from the [Homework section](https://socket.io/docs/v4/tutorial/ending-notes#homework) and implement them.
