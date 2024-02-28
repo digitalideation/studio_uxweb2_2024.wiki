@@ -8,7 +8,7 @@ Die Sensoren der mobilen Geräte könnten benutzt werden, um die Applikation auf
 
 # Projekte aus den letzten Jahren
 **Lina Haag, Nicole Jeannerat, Julian Birrer, Moritz Züst**, Mash Room, 2023,
-[Video](https://dms.licdn.com/playlist/vid/D4D05AQFwUe0MveQdrA/mp4-720p-30fp-crf28/0/1684248472868?e=1707814800&v=beta&t=GI0SNHU9cDNKvHMw5bUYRYalBCFIfMTZSkv2VNiPcu4)
+[Video](https://www.linkedin.com/feed/update/urn:li:activity:7064250327864156160/?originTrackingId=I4%2FwkreZSzi1cWvRJ4gssQ%3D%3D)
 
 
 **Nicolas Vondru, Vanessa Buchmann, Nathalie Schwartz**, Babushka Run, 2022, [Video](https://www.youtube.com/watch?v=ACtn4fond94&feature=youtu.be)
