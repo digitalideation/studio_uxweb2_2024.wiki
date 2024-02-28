@@ -15,3 +15,4 @@ CSS alone offers limited functionality to control CSS animations. With JavaScrip
 - [MDN on CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations)
 - [MDN on SVG](https://developer.mozilla.org/en-US/docs/Web/SVG)
 - [MDN on SVG animations with SMIL](https://developer.mozilla.org/en-US/docs/Web/SVG/SVG_animation_with_SMIL)
+- [SVG Viewbox Tutorial](https://www.digitalocean.com/community/tutorials/svg-svg-viewbox)
