@@ -42,5 +42,9 @@ Many sensors of mobile devices can be accessed from the browser. Note that there
 * [Remote debugging (make sure to enable port fowarding)](https://developer.chrome.com/docs/devtools/remote-debugging/)
 ![](images/mobile_debugging.jpg)
 
+
+## Remote debugging iOS and Android
+* [Debugging mobile devices](https://general.support.brightcove.com/developer/debugging-mobile-devices.html)
+
 ## Demo application
 * [Demo application shown in class](https://github.com/mhusm/di-sensors)
