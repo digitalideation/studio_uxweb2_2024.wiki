@@ -35,3 +35,7 @@ Modern browser developer tools come with a _network_ tab to help you find issues
 ### Optional futher reading matrial on HTTPS and HTTP/2
 * [HTTPS](https://developers.google.com/search/docs/advanced/security/https?hl=en&visit_id=637460591423716973-1265265362&rd=1)
 * [Evolution of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Evolution_of_HTTP)
+
+### Reading material on REST APIs
+* [Smashing Magazine: Understanding And Using REST APIs](https://www.smashingmagazine.com/2018/01/understanding-using-rest-api/)
+* [Postman: What Is a REST API? Examples, Uses, and Challenges](https://blog.postman.com/rest-api-examples/)
